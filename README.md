@@ -1,4 +1,4 @@
-# Michail Nathanail Miliski
+# Michail Nathanail
 
 CS & Telecommunications student at NKUA (Athens, Greece).
 
